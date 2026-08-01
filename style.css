@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+
+.carousel-scene{
+    width: 100%;
+    height: 100vh;
+    perspective: 1000px;
+    overflow: hidden;
+}
+
+
+.carousel{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    transform-style: preserve-3d;
+    animation: spini 25s linear infinite;
+}
+
+.carousel-items{
+    height: 25%;
+  position: absolute;
+    width: 15%;
+}
+
+.carousel-items img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.carousel-items:nth-child(1){
+    transform: rotateY(0deg) translateZ(500px);
+}
+.carousel-items:nth-child(2){
+    transform: rotateY(45deg) translateZ(500px);
+}
+.carousel-items:nth-child(3){
+    transform: rotateY(90deg) translateZ(500px);
+}
+.carousel-items:nth-child(4){
+    transform: rotateY(135deg) translateZ(500px);
+}
+.carousel-items:nth-child(5){
+    transform: rotateY(180deg) translateZ(500px);
+}
+.carousel-items:nth-child(6){
+    transform: rotateY(225deg) translateZ(500px);
+}
+.carousel-items:nth-child(7){
+    transform: rotateY(270deg) translateZ(500px);
+}
+.carousel-items:nth-child(8){
+    transform: rotateY(315deg) translateZ(500px);
+}
+
+@keyframes spini {
+    from{
+        transform: rotateY(0);
+    }
+    to{
+        transform: rotateY(360deg);
+    }
+}
